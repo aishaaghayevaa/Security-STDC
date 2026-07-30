@@ -16,3 +16,6 @@ backend/uploads/
 # Logs
 *.log
 npm-debug.log*
+
+# Local backup artifacts
+backups/
